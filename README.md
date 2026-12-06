@@ -1,8 +1,9 @@
-# TomasiaForge — Portefólio
 
-Portefólio profissional desenvolvido com HTML, CSS e JavaScript. O objectivo é apresentar experiência, competências, projectos demonstrativos e áreas de interesse em Tecnologias de Informação.
+# TomasiaForge — Portfolio
 
-## Estrutura
+Professional portfolio built with HTML, CSS, and JavaScript. Its purpose is to showcase experience, skills, sample projects, and areas of interest in Information Technology.
+
+## Structure
 
 ```text
 .
@@ -13,36 +14,37 @@ Portefólio profissional desenvolvido com HTML, CSS e JavaScript. O objectivo é
 └── README.md
 ```
 
-## Executar localmente
+## Run locally
 
-1. Clona o repositório:
+1. Clone the repository:
    ```bash
    git clone https://github.com/SEU-UTILIZADOR/tomasiaforge.git
    ```
-2. Abre a pasta do projecto.
-3. Abre `index.html` no browser. Também podes usar a extensão Live Server do VS Code.
+2. Open the project folder.
+3. Open `index.html` in your browser. You can also use the VS Code Live Server extension.
 
-Não é necessário instalar dependências nem executar um processo de build.
+No dependencies or build process are required.
 
-## Personalização antes de publicar
+## Customization before publishing
 
-- Actualiza o perfil, a experiência e as competências em `index.html`.
-- Substitui `SEU-EMAIL@exemplo.com`, `SEU-PERFIL` e `SEU-UTILIZADOR` pelos teus contactos reais.
-- Substitui os projectos de exemplo por projectos reais ou laboratórios pessoais, com links para os respectivos repositórios.
-- Se adicionares um CV, coloca uma versão pública e revista em `assets/`.
-- Não publiques código proprietário, credenciais, dados de clientes ou informação interna de empregadores.
+- Update the profile, experience, and skills in `index.html`.
+- Replace `SEU-EMAIL@exemplo.com`, `SEU-PERFIL`, and `SEU-UTILIZADOR` with your actual contact details.
+- Replace the sample projects with real projects or personal labs, including links to their respective repositories.
+- If you add a CV, place a reviewed public version in `assets/`.
+- Do not publish proprietary code, credentials, client data, or internal employer information.
 
-## Publicar no GitHub Pages
+## Publish on GitHub Pages
 
-1. Cria um repositório público chamado `tomasiaforge` no GitHub.
-2. Envia os ficheiros deste projecto para a branch `main`.
-3. No repositório, abre **Settings → Pages**.
-4. Em **Build and deployment**, escolhe **Deploy from a branch**.
-5. Selecciona a branch `main` e a pasta `/ (root)`, depois guarda.
-6. Aguarda a publicação. O GitHub apresentará o endereço do site na mesma página de Pages.
+1. Create a public repository named `tomasiaforge` on GitHub.
+2. Push this project's files to the `main` branch.
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select the `main` branch and the `/ (root)` folder, then save.
+6. Wait for the site to be published. GitHub will display the site URL on the Pages page.
 
-## Tecnologias
+## Technologies
 
 - HTML5
-- CSS3 (layout responsivo)
-- JavaScript (menu mobile e ano automático)
+- CSS3 (responsive layout)
+- JavaScript (mobile menu and automatic year)
+
